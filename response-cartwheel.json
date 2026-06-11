@@ -1,0 +1,150 @@
+{
+    "job_id": "a91352fc-22fc-8345-875e-f53df1cd75d3",
+    "order_id": "061394",
+    "source": "MOTOCLICK",
+    "status": "done_delivered",
+    "status_code": 54,
+    "notes": {
+        "pickup_notes": "Order ID: QYY4EAN1",
+        "dropoff_notes": "Special instructions: DELIVERY_BY_MERCHANT - LEAVE_AT_DOOR - Please leave order at Apt. 5D door. Thank You. - Apt. 5D, Apt. 5D"
+    },
+    "timestamps": {
+        "created_at": "2026-06-01T03:47:36-0700",
+        "pickup_by": "2026-06-01T03:57:59-0700",
+        "deliver_by": "2026-06-01T04:02:59-0700",
+        "pickup_eta": "2026-06-01T04:13:28-0700",
+        "dropoff_eta": "2026-06-01T04:20:37-0700",
+        "last_assigned_at": "2026-06-01T03:47:38-0700",
+        "pickup_check_in_at": "2026-06-01T04:08:05-0700",
+        "last_picked_up_at": "2026-06-01T04:13:35-0700",
+        "finished_at": "2026-06-01T04:20:44-0700"
+    },
+    "pickup_eta": "2026-06-01T04:13:28-0700",
+    "dropoff_eta": "2026-06-01T04:20:37-0700",
+    "payments": {
+        "payment_type": "order_paid_tips_cash",
+        "total": 41.5,
+        "company_delivery_fee": 0.0,
+        "delivery_fee": 0.0
+    },
+    "flags": {
+        "signature_loaded": false,
+        "is_contactless_delivery": false,
+        "catering": false,
+        "controlled_substances": false,
+        "barcode_loaded": {
+            "at_pickup": false,
+            "at_dropoff": false
+        },
+        "photo_needed": {
+            "at_pickup": "optional",
+            "at_dropoff": "required"
+        },
+        "photo_loaded": {
+            "at_pickup": false,
+            "at_dropoff": false
+        }
+    },
+    "dsp": {
+        "delivery_id": "del_Z_RUM5HTSniahCvvGveQeg",
+        "delivery_fee": 10.1,
+        "quoted_pickup_eta": "2026-06-01T04:00:38-0700",
+        "quoted_dropoff_eta": "2026-06-01T04:33:30-0700"
+    },
+    "catering": false,
+    "pickup": {
+        "id": "55cf329e-d3bc-f5cf-a4f9-c93541da7fc7",
+        "name": "Georges Restaurant",
+        "external_pickup_id": "CW-3657809-1772312609778-676700",
+        "address": {
+            "address": "3000 Buhre Avenue, The Bronx, NY 10461",
+            "location": {
+                "latitude": 40.8469555,
+                "longitude": -73.8320046
+            }
+        },
+        "team": {
+            "id": "58ea1108-8549-c5c4-e93c-844d1668f838"
+        },
+        "notes": "Sauce Order ID: FCM23D9P",
+        "flags": {
+            "barcode_required": {
+                "at_pickup": false,
+                "at_dropoff": false
+            }
+        }
+    },
+    "dropoff": {
+        "name": "Matthew F.",
+        "address": {
+            "address": "3073 Buhre Ave, Bronx, NY 10461, USA",
+            "location": {
+                "latitude": 40.8479397,
+                "longitude": -73.8301842
+            }
+        }
+    },
+    "driver": {
+        "id": "e3514f3e-e249-d413-2f53-77140da3066a",
+        "phone": "+17082602976",
+        "name": "AXCEL A.",
+        "first_name": "AXCEL",
+        "last_name": "A.",
+        "dsp": {
+            "code": "UberDirect",
+            "name": "Uber Direct"
+        },
+        "location": {
+            "latitude": 40.84783,
+            "longitude": -73.83007
+        },
+        "date_of_birth": "2004-06-01",
+        "team": {
+            "id": "d88f7765-2f49-ae6c-6391-80ddc665b87b"
+        }
+    },
+    "allowed_vehicles": "Car,Motorcycle,Bicycle",
+    "log": [
+        {
+            "status": "done_delivered",
+            "status_code": 54,
+            "timestamp": "2026-06-01T04:20:44-0700"
+        },
+        {
+            "status": "at_dropoff",
+            "status_code": 53,
+            "timestamp": "2026-06-01T04:15:59-0700"
+        },
+        {
+            "status": "transit_to_dropoff",
+            "status_code": 52,
+            "timestamp": "2026-06-01T04:13:35-0700"
+        },
+        {
+            "status": "at_pickup",
+            "status_code": 51,
+            "timestamp": "2026-06-01T04:13:35-0700"
+        },
+        {
+            "status": "at_pickup",
+            "status_code": 51,
+            "timestamp": "2026-06-01T04:08:53-0700"
+        },
+        {
+            "status": "transit_to_pickup",
+            "status_code": 11119,
+            "timestamp": "2026-06-01T04:02:28-0700"
+        },
+        {
+            "status": "assigned",
+            "status_code": 50,
+            "timestamp": "2026-06-01T03:47:43-0700"
+        }
+    ],
+    "urls": {
+        "tracking_link": "https://x.trycartwheel.com/track/#lbuu",
+        "photos": [
+            "https://tb-static.uber.com/prod/file-upload/uploads/direct-image-capture/ea74433a-4203-403e-bae9-d78f59d44f44"
+        ]
+    }
+}

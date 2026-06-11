@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(C:\\\\Users\\\\rodri\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe *)",
+      "Bash(\"C:\\\\Users\\\\rodri\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe\" cartwheel_fetch.py --force --limit 1)",
+      "Bash('C:\\\\Users\\\\rodri\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe' -c ' *)",
+      "Bash(\"C:\\\\Users\\\\rodri\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe\" cartwheel_fetch.py --limit 2)"
+    ]
+  }
+}
